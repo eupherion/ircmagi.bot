@@ -1,0 +1,33 @@
+[[ircServer]]
+ircServerHost = "176.108.252.56"
+ircServerPort = 6660
+ircServerPass = ""
+
+[[ircServer]]
+ircServerHost = "irc.psybnc.su"
+ircServerPort = 6660
+ircServerPass = ""
+
+[[ircServer]]
+ircServerHost = "irc.anarxi.st"
+ircServerPort = 7770
+ircServerPass = ""
+
+[[ircServer]]
+ircServerHost = "irc.tomsk.net"
+ircServerPort = 6666
+ircServerPass = ""
+
+[ircClient]
+ircBotUser = "bot"
+ircBotNick = "zmeu"
+ircBotRnam = "IRC Magi Quotes Bot"
+ircBotNspw = "SECRET_PASSWORD" # вписать пароль от ника бота
+ircBotAcon = true
+ircBotCsym = "!"
+ircBotDccv = "Magi IRC Bot (Linux)"
+ircBotChan = [ "#ircxx", "#magi",]
+ircBotAdmi = [ "const", "beast", "const[aw]", "const[m]",]
+ircBotLogs = "rusnet.irc.log"
+ircRawLogs = false
+daemonMode = true
